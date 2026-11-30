@@ -140,7 +140,8 @@
       "name": "pepe",
       "offset": 4,
       "fijos": [
-        0
+        0,
+        2
       ]
     }
   ],
