@@ -138,7 +138,10 @@
     {
       "id": 31,
       "name": "pepe",
-      "offset": 4
+      "offset": 4,
+      "fijos": [
+        0
+      ]
     }
   ],
   "marks": {
