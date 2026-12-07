@@ -67,6 +67,11 @@
       "offset": 0
     },
     {
+      "id": 21,
+      "name": "VIZCAINO RUIZ JOSE",
+      "offset": 1
+    },
+    {
       "id": 16,
       "name": "BENEDICTO CAYUELAS FRANCISCO",
       "offset": 0
@@ -89,11 +94,6 @@
     {
       "id": 20,
       "name": "MANZANARES PATIÑO VICENTE",
-      "offset": 1
-    },
-    {
-      "id": 21,
-      "name": "VIZCAINO RUIZ JOSE",
       "offset": 1
     },
     {
