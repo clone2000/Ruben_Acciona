@@ -27,6 +27,11 @@
       "offset": 2
     },
     {
+      "id": 21,
+      "name": "VIZCAINO RUIZ JOSE",
+      "offset": 1
+    },
+    {
       "id": 8,
       "name": "GOMEZ MARTINEZ JOSE MANUEL",
       "offset": 4
@@ -39,11 +44,6 @@
     {
       "id": 10,
       "name": "CORDOBA MORALES FRANCISCO",
-      "offset": 1
-    },
-    {
-      "id": 21,
-      "name": "VIZCAINO RUIZ JOSE",
       "offset": 1
     },
     {
