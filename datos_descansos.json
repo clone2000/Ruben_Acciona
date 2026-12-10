@@ -538,9 +538,7 @@
     "10|2026-12-26": "AP",
     "24|2026-12-09": "BA",
     "24|2026-12-10": "BA",
-    "10|2026-12-15": "V",
-    "24|2026-12-11": "BA",
-    "24|2026-12-12": "BA"
+    "10|2026-12-15": "V"
   },
   "festivos": {
     "2026-11-03": "PATRON BARRENDEROS",
@@ -1830,52 +1828,7 @@
         "notas": ""
       },
       "9": {
-        "obra": "ENSERES 1",
-        "turno": "",
-        "notas": ""
-      },
-      "11": {
-        "obra": "BARRIDO MEC",
-        "turno": "",
-        "notas": ""
-      },
-      "13": {
-        "obra": "BARRIDO MEC",
-        "turno": "",
-        "notas": ""
-      },
-      "14": {
-        "obra": "CARTON",
-        "turno": "",
-        "notas": ""
-      },
-      "16": {
-        "obra": "ENSERES 1",
-        "turno": "",
-        "notas": ""
-      },
-      "18": {
-        "obra": "ENSERES 2",
-        "turno": "",
-        "notas": ""
-      },
-      "19": {
-        "obra": "BARRIDO MEC",
-        "turno": "",
-        "notas": ""
-      },
-      "22": {
-        "obra": "06",
-        "turno": "",
-        "notas": ""
-      },
-      "23": {
-        "obra": "ENSERES 2",
-        "turno": "",
-        "notas": ""
-      },
-      "25": {
-        "obra": "BALDEO",
+        "obra": "EN",
         "turno": "",
         "notas": ""
       }
