@@ -2955,6 +2955,11 @@
         "obra": "",
         "turno": "",
         "notas": "HORAS SINDICALES"
+      },
+      "14": {
+        "obra": "CARTON",
+        "turno": "",
+        "notas": ""
       }
     }
   },
